@@ -7,6 +7,8 @@ Documentación general, decisiones y estado de aprobación de LawWare. El SQL de
 - [Decisiones pendientes](decisions/DECISIONES_PENDIENTES.md)
 - [Informe de reorganización](reports/REORGANIZACION_PROYECTO.md)
 - [Revisión previa a publicación](reports/REVISION_PRE_PUBLICACION.md)
+- [Verificación del MVP integrado local](reports/MVP_INTEGRADO_LOCAL_2026-11-30.md)
+- [Cierre de registro, privacidad e integración local](reports/CIERRE_REGISTRO_PRIVACIDAD_2026-11-30.md)
 - [Arquitectura](architecture/ARQUITECTURA_GENERAL.md)
 
-Estado: **validado en desarrollo local, con observaciones**. Auth0, Render, Vercel y el pool real no se han integrado ni validado en esta etapa; no existe aprobación para producción ni dictamen jurídico.
+Estado: **validado en desarrollo local, con observaciones**. Auth0 se utiliza en desarrollo para los recorridos manuales comprobados; el registro de una identidad nueva aún no se verifica. Render y Vercel no se han desplegado. No existe aprobación de producción ni dictamen jurídico.
