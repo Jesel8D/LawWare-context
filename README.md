@@ -10,6 +10,7 @@ Documentación general, decisiones y estado de aprobación de LawWare. El SQL de
 - [Verificación del MVP integrado local](reports/MVP_INTEGRADO_LOCAL_2026-11-30.md)
 - [Cierre de registro, privacidad e integración local](reports/CIERRE_REGISTRO_PRIVACIDAD_2026-11-30.md)
 - [Implementación candidata de autenticación local](reports/AUTENTICACION_LOCAL_2026-12-02.md)
+- [Estado técnico actual y pendientes externos](reports/ESTADO_ACTUAL_2026-12-02.md)
 - [Arquitectura](architecture/ARQUITECTURA_GENERAL.md)
 
-Estado: **validado en desarrollo local, con observaciones**. Se implementó un flujo candidato de correo y contraseña sin proveedor externo, con aceptación legal previa y activación administrativa. La integración y migración se probaron en una base temporal; no se completó el alta con un aviso institucional aprobado ni se verificó propiedad del correo. Render y Vercel no se han desplegado. No existe aprobación de producción ni dictamen jurídico.
+Estado: **validado en desarrollo local, con observaciones**. El registro local con correo y contraseña se comprobó con datos ficticios, persistencia temporal y aceptación previa del aviso sintético. Las vistas de aprendizaje, evaluaciones, dilemas y administración tienen integración de laboratorio. Esto no habilita datos reales: faltan aviso institucional aprobado, correo verificado y recuperación, decisión de activación, base persistente autorizada, revisión de seguridad y despliegue. Consulta el [estado técnico actual](reports/ESTADO_ACTUAL_2026-12-02.md).
