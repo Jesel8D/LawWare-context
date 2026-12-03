@@ -12,7 +12,7 @@
 ## Validaciones ejecutadas
 
 - Backend: 44 pruebas pasaron; 20 se omitieron por requerir otras bases configuradas. Tres pruebas de autenticación consultaron PostgreSQL 18 temporal con rol técnico sin privilegios elevados.
-- Frontend: 37 pruebas pasaron; se probó la interfaz del registro con respuestas simuladas. `typecheck`, `lint` y build de Next.js terminaron correctamente.
+- Frontend: 36 pruebas unitarias pasaron; se probó la interfaz del registro con respuestas simuladas. `typecheck`, `lint` y build de Next.js terminaron correctamente. En E2E, 10 casos informaron aprobación y tres quedaron omitidos; Playwright no cerró limpiamente, por lo que esa ejecución completa no se da por aprobada. La prueba enfocada que garantiza separación entre rutas reales y demo pasó.
 - Migración: baselines, migración v2.1, vertical académico, migración v2.2 y propuesta de activación se aplicaron a una base PostgreSQL temporal vacía.
 - npm audit: cero vulnerabilidades conocidas en las dependencias instaladas de backend y frontend.
 
@@ -23,3 +23,7 @@
 - Definir la verificación de correo y el proceso operativo de activación. Hoy la cuenta puede registrarse, pero permanece pendiente y sin permisos académicos hasta activación autorizada.
 - Probar un recorrido de alta, cierre de sesión, ingreso, activación y acceso académico completo sobre una copia autorizada con contenido aprobado.
 - Revisar el cambio, el texto legal y la configuración de despliegue antes de producción. No hay aprobación legal, auditoría de seguridad externa, ni despliegue a Render o Vercel.
+
+## Verificación posterior
+
+Se comparó la rama frontend con la base anterior a Auth0: la landing, el caso interactivo, el catálogo y las vistas de aprendizaje, dilemas y administración permanecen. Se quitó el formulario simulado de las rutas reales de acceso; las páginas `/demo` siguen separadas. En el espacio actual, la ruta de registro devuelve 503 porque el backend y PostgreSQL no están activos.
