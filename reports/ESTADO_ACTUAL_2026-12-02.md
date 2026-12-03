@@ -27,7 +27,7 @@ Revisión de las ramas de trabajo de frontend, backend, database y context. Dist
 | Backend: TypeScript, ESLint y compilación | Aprobados. |
 | Backend: prueba de humo | Aprobada: `/health` devuelve 200 y autenticación no configurada permanece cerrada con `503 AUTH_NOT_CONFIGURED`. |
 | Backend: pruebas unitarias | 41 aprobadas; 23 omitidas por dependencias de integración, PostgreSQL o configuración adicional. |
-| Registro local | Alta sintética, aceptación legal y sesión autenticada confirmadas en la base temporal. No se usaron datos personales. |
+| Registro e inicio locales | Alta sintética y aceptación legal persistidas; cierre e inicio de sesión repetido correctos. Un alta directa sin aceptación recibe HTTP 403. No se usaron datos personales. La cuenta de prueba queda pendiente de activación académica. |
 
 Las comprobaciones automáticas de accesibilidad no sustituyen revisión manual con lectores de pantalla, contraste en todos los estados y componentes, ni validación con estudiantes. El sitio no contiene actualmente audio ni video educativo; por ello no hay recursos multimedia a los que aplicar subtítulos/transcripciones.
 
